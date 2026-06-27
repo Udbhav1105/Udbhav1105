@@ -89,9 +89,9 @@ I enjoy building scalable full-stack applications and solving real-world problem
 
 ## 🤝 Let's Connect
 
-📧 Email: yourmail@gmail.com
+📧 Email: udbhavmsr@gmail.com
 
-💼 LinkedIn: https://linkedin.com/in/your-link
+💼 LinkedIn: www.linkedin.com/in/udbhav-mishra-7a567a286
 
 🌐 Portfolio: (Coming Soon)
 
